@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #020617, #172554, #312e81);
+}
+
+.calculator {
+    width: 360px;
+    max-width: 100%;
+    padding: 28px;
+    border-radius: 28px;
+    background: rgba(15, 23, 42, 0.95);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.08);
+    animation: appear 0.6s ease;
+}
+
+h2 {
+    color: #38bdf8;
+    text-align: center;
+    font-size: 25px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin: 8px 0 22px;
+    font-size: 13px;
+}
+
+.display {
+    background: #020617;
+    padding: 15px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    min-height: 95px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#previous {
+    color: #64748b;
+    text-align: right;
+    min-height: 20px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+#result {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 34px;
+    text-align: right;
+    font-weight: 600;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    background: #1e293b;
+    color: #f8fafc;
+    font-size: 21px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: #334155;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.93);
+}
+
+.clear {
+    background: #ef4444;
+}
+
+.clear:hover {
+    background: #dc2626;
+}
+
+.special {
+    background: #475569;
+}
+
+.operator {
+    background: #0369a1;
+    color: white;
+}
+
+.operator:hover {
+    background: #0284c7;
+}
+
+.equal {
+    background: #16a34a;
+}
+
+.equal:hover {
+    background: #22c55e;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 420px) {
+    .calculator {
+        padding: 20px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 19px;
+    }
+}
